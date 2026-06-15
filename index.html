@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps Notes App</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>DevOps Tasks & Notes</h1>
+        
+        <form id="noteForm">
+            <input type="text" id="title" placeholder="Название задачи" required>
+            <textarea id="content" placeholder="Описание..." rows="3" required></textarea>
+            <button type="submit">Отправить в базу данных</button>
+        </form>
+
+        <div id="notesContainer"></div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
