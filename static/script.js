@@ -10,7 +10,7 @@ async function fetchNotes() {
         notes.forEach(note => {
             const card = document.createElement('div');
             card.className = 'note-card';
-            card.innerHTML = <h3>${note.title}</h3><p>${note.content}</p>;
+            card.innerHTML = `<h3>${note.title}</h3><p>${note.content}</p>`;
             container.appendChild(card);
         });
     } catch (error) {
